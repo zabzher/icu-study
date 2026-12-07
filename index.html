@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>تحميل تطبيق مذاكرة ICU</title>
-<meta name="description" content="مذاكرة ICU: مراجعة تمريض العناية المركزة في 207 كارت مذاكرة، مقسّمة على 22 درسًا. تحميل مباشر لملف APK لأندرويد.">
+<meta name="description" content="مذاكرة ICU: مراجعة تمريض العناية المركزة في 207 كارت مذاكرة، مقسّمة على 22 درسًا. تحميل مباشر لملف APK لأندرويد، أو استخدمه من المتصفح.">
 <link rel="icon" href="icon.png" type="image/png">
 <style>
   :root {
@@ -49,6 +49,7 @@
   @media (min-width: 768px) { h1 { font-size: 36px; } }
   .fact { color: #2f7d6b; font-size: 13px; margin: 0 0 14px; }
   .intro { margin: 0 0 26px; color: var(--ink); }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
   .cta {
     display: inline-flex;
     align-items: center;
@@ -63,6 +64,13 @@
     text-decoration: none;
   }
   .cta:hover, .cta:focus { background: #16504f; }
+  .cta.secondary {
+    background: var(--page);
+    color: var(--ink);
+    border: 1px solid var(--hairline);
+    box-shadow: 0 1px 2px rgba(37, 31, 33, 0.06);
+  }
+  .cta.secondary:hover, .cta.secondary:focus { background: var(--page); border-color: #c9c5c6; }
   .meta { margin: 12px 0 0; color: var(--ink-2); font-size: 13px; }
   h2 {
     font-family: "Aime", Georgia, "Times New Roman", serif;
@@ -106,11 +114,14 @@
 <main class="page">
   <img class="icon" src="icon.png" alt="أيقونة تطبيق مذاكرة ICU" width="72" height="72">
   <h1>مذاكرة ICU</h1>
-  <p class="fact">الإصدار 1.0</p>
+  <p class="fact">الإصدار 2.0</p>
   <p class="intro">مراجعة تمريض العناية المركزة في 207 كارت مذاكرة، مقسّمة على 22 درسًا.</p>
 
-  <a class="cta" href="ICUStudy-1.0.apk" download="ICUStudy-1.0.apk">تحميل التطبيق</a>
-  <p class="meta">ملف APK · 50 كيلوبايت · أندرويد 7.0 أو أحدث</p>
+  <div class="actions">
+    <a class="cta" href="ICUStudy-2.0.apk" download="ICUStudy-2.0.apk">تحميل التطبيق</a>
+    <a class="cta secondary" href="app/">افتح التطبيق في المتصفح</a>
+  </div>
+  <p class="meta">ملف APK · 156 كيلوبايت · أندرويد 7.0 أو أحدث</p>
 
   <h2>طريقة التثبيت</h2>
   <ol>
@@ -126,17 +137,16 @@
 
   <h2>بيانات التطبيق</h2>
   <dl>
-    <div class="row"><dt>الإصدار</dt><dd>1.0</dd></div>
-    <div class="row"><dt>الحجم</dt><dd>50 كيلوبايت</dd></div>
+    <div class="row"><dt>الإصدار</dt><dd>2.0</dd></div>
+    <div class="row"><dt>الحجم</dt><dd>156 كيلوبايت</dd></div>
     <div class="row"><dt>أندرويد</dt><dd>7.0 أو أحدث</dd></div>
     <div class="row"><dt>المحتوى</dt><dd>207 كارت في 22 درسًا</dd></div>
   </dl>
 
   <h2>عن التطبيق</h2>
-  <p class="body">التطبيق واجهة صغيرة بتفتح صفحة المذاكرة الحية على الإنترنت، فالكروت والدروس الجديدة بتظهرلك من غير ما تعيد تثبيت التطبيق.</p>
-  <p class="body">عشان كده محتاج اتصال بالإنترنت، وصفحة المذاكرة خاصة بحساب صاحب التطبيق، فمحتاجة تسجيل دخول بحسابه.</p>
+  <p class="body">التطبيق شغال من غير إنترنت خالص، مفيش أي بيانات بتطلع منه لأي مكان، والمحتوى اللي جواه ملاحظاتك أنت في المذاكرة.</p>
 
-  <p class="closing">الإصدار 1.0 · الحجم 50 كيلوبايت · الصفحة دي آخر تحديث لها 7 ديسمبر 2026.</p>
+  <p class="closing">الإصدار 2.0 · الحجم 156 كيلوبايت · الصفحة دي آخر تحديث لها 7 ديسمبر 2026.</p>
 </main>
 </body>
 </html>
